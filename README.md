@@ -1,20 +1,28 @@
-# Welcome
 <div align="center">
 
-[![Welcome Page](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=75&pause=1000&color=E16501&background=0C101C&center=true&vCenter=true&width=1500&height=150&lines=Hello%2C+Developers!;I'm+D.V.Sathwik+Reddy;A+Big+Data+and+Cloud+Enthusiast;Welcome+to+my+GitHub+Repository;Let's+Innovate+Together!)](https://github.com/DVSR1411)
+[![Welcome Page](hero.svg)](https://github.com/DVSR1411)
 </div>
 
 ## About Me😎
-<div align="justify">
+Project Engineer at **C-DAC Hyderabad** | Data Engineering | Cloud | DevOps
 
-Hi, I'm Sathwik, a Computer Science graduate currently working as a Project Engineer at C-DAC Hyderabad. I have hands-on experience in Cloud Computing and Big Data technologies, designing and building scalable data-driven solutions using AWS and Azure to enable efficient data processing and analytics.
+I build scalable, data-driven solutions, from raw data to dashboards.
 
-I'm skilled in programming with C and Python, and experienced in working with Ubuntu Linux environments. I use Git and GitHub for version control and Jenkins for CI/CD automation, along with Docker for containerization, Kubernetes for orchestration, and Terraform for infrastructure provisioning.
-
-As a Data Engineer, I work with PostgreSQL and MySQL for querying and managing structured data, Hadoop for distributed storage, and Snowflake for scalable cloud data warehousing. I use PySpark for large-scale data processing, Kafka for building real-time streaming pipelines, and dbt for data transformation and modeling. For workflow automation, I rely on Apache Airflow to design, schedule, and monitor complex data pipelines. I also use Power BI for concise, interactive data visualizations and reporting.
-
-I enjoy solving problems, learning continuously, and collaborating with teams to deliver reliable, scalable, and data-driven solutions.
-</div>
+- 💻 Programming in **Python** and **C**
+- 🐧 Working with **Ubuntu Linux** and writing **Bash** scripts
+- 🗄️ Querying data with **PostgreSQL** and **MySQL**
+- ☁️ Working with **AWS** and **Microsoft Azure**
+- ⚡ Streaming real-time data with **Apache Kafka**
+- 📊 Building data pipelines with **PySpark** on **Databricks**
+- ❄️ Warehousing data in **Snowflake**
+- 🧱 Transforming and modeling data with **dbt**
+- 💾 Storing large datasets with **Hadoop**
+- 🔁 Orchestrating pipelines with **Apache Airflow**
+- 📈 Building dashboards and reports with **Power BI**
+- ⚙️ Managing code with **Git** and automating CI/CD with **Jenkins**
+- 📦 Packaging applications with **Docker** and deploying them with **Kubernetes**
+- 🛠️ Provisioning infrastructure with **Terraform**
+- 🤝 Problem-solving, continuous learning, and collaboration
 
 ## My Tech Stack 🛠️
 <div align="center">
@@ -27,12 +35,12 @@ I enjoy solving problems, learning continuously, and collaborating with teams to
   <img src="https://img.icons8.com/?size=100&id=xSkewUSqtErH&format=png&color=000000" alt="Pandas" title="Pandas" width="50" height="50" style="margin:5px;" />
   <img src="https://icon.icepanel.io/Technology/svg/PostgresSQL.svg" alt="PostgreSQL" title="PostgreSQL" width="50" height="50" style="margin:5px;" />
   <img src="https://icon.icepanel.io/Technology/svg/MySQL.svg" alt="MySQL" title="MySQL" width="50" height="50" style="margin:5px;" />
-  <img src="https://companieslogo.com/img/orig/SNOW-cf55aa82.svg" alt="Snowflake" title="Snowflake" width="50" height="50" style="margin:5px;" />
-  <img src="https://databricks-ui-assets-v2-gsd4bmhzapcyenec.b02.azurefd.net/static/image/dbt_icon.4b25a2c58b3c1691.png" alt="Data Build Tool" title="Data Build Tool" width="50" height="50" style="margin:5px;" />
   <img src="https://icon.icepanel.io/Technology/svg/Apache-Hadoop.svg" alt="Apache Hadoop" title="Apache Hadoop" width="50" height="50" style="margin:5px;" />
   <img src="https://icon.icepanel.io/Technology/png-shadow-512/Apache-Kafka.png" alt="Apache Kafka" title="Apache Kafka" width="50" height="50" style="margin:5px;" />
   <img src="https://icon.icepanel.io/Technology/svg/Apache-Spark.svg" alt="Apache Spark" title="Apache Spark" width="50" height="50" style="margin:5px;" />
   <img src="https://companieslogo.com/img/orig/databricks-2f87cf5e.svg" alt="Databricks" title="Databricks" width="50" height="50" style="margin:5px;" />
+    <img src="https://companieslogo.com/img/orig/SNOW-cf55aa82.svg" alt="Snowflake" title="Snowflake" width="50" height="50" style="margin:5px;" />
+  <img src="https://databricks-ui-assets-v2-gsd4bmhzapcyenec.b02.azurefd.net/static/image/dbt_icon.4b25a2c58b3c1691.png" alt="Data Build Tool" title="Data Build Tool" width="50" height="50" style="margin:5px;" />
   <img src="https://icon.icepanel.io/Technology/svg/Apache-Airflow.svg" alt="Apache Airflow" title="Apache Airflow" width="50" height="50" style="margin:5px;" />
   <img src="https://img.icons8.com/?size=100&id=Ny0t2MYrJ70p&format=png&color=000000" alt="Microsoft Power BI" title="Microsoft Power BI" width="50" height="50" style="margin:5px;" />
   <img src="https://icon.icepanel.io/Technology/svg/C.svg" alt="C Programming" title="C Programming" width="50" height="50" style="margin:5px;" />
@@ -50,6 +58,7 @@ I enjoy solving problems, learning continuously, and collaborating with teams to
 [<img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" title="AWS Certified Cloud Practitioner" width="100" height="100">](https://www.credly.com/badges/bde41935-66ac-4ae6-91cc-3fc265ec87e5/public_url)
 [<img src="https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="AWS Certified Solutions Architect - Associate" title="AWS Certified Solutions Architect - Associate" width="100" height="100">](https://www.credly.com/badges/32147648-871a-408e-a807-7556d62cdc81/public_url)
 [<img src="https://images.credly.com/images/70eb1e3f-d4de-4377-a062-b20fb29594ea/azure-data-fundamentals-600x600.png" alt="Microsoft Certified: Azure Data Fundamentals" title="Microsoft Certified: Azure Data Fundamentals" width="100" height="100">](https://learn.microsoft.com/api/credentials/share/en-us/dvsr1411/AE941330E9987EC2?sharingId=3DD986B7CD0075F6)
+[<img src="https://www.databricks.com/sites/default/files/2025-10/associate-badge-de.png" alt="Databricks Certified Data Engineer Associate" title="Databricks Certified Data Engineer Associate" width="100" height="100">](https://learn.microsoft.com/api/credentials/share/en-us/dvsr1411/AE941330E9987EC2?sharingId=3DD986B7CD0075F6)
 </div>
 
 ## My GitHub Portfolio📈
@@ -62,7 +71,7 @@ I enjoy solving problems, learning continuously, and collaborating with teams to
 </div>
 
 ## Let's Connect🤝
-I'm always excited to connect, collaborate, and push the boundaries of what's possible in DevOps. Reach out and let's build something amazing together.🌟
+I'm always excited to connect, collaborate, and push the boundaries of what's possible in Data Engineering and Cloud. Reach out and let's build something amazing together.🌟
 <div align="center">
   
 [<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">](mailto:d.v.sathwikreddy@gmail.com)

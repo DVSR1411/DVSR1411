@@ -1,0 +1,253 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+  width="640" height="253" viewBox="0 0 640 253"
+  role="img" aria-labelledby="title" font-family="Menlo, Consolas, monospace">
+  <title id="title">D.V.Sathwik Reddy — developer terminal</title>
+  <defs>
+    <linearGradient id="background" x2="0" y2="1">
+      <stop stop-color="#1a1650"/>
+      <stop offset=".45" stop-color="#0f2f74"/>
+      <stop offset=".8" stop-color="#0b4f7a"/>
+      <stop offset="1" stop-color="#0c6676"/>
+    </linearGradient>
+    <radialGradient id="planet" cx=".34" cy=".30" r=".75">
+      <stop stop-color="#5fb8ff"/>
+      <stop offset=".6" stop-color="#3a8be0"/>
+      <stop offset="1" stop-color="#2f78cf"/>
+    </radialGradient>
+    <radialGradient id="aurora-violet" cx=".5" cy=".5" r=".5">
+      <stop stop-color="#b48cff" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#7b4fd6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="aurora-a" x2="1">
+      <stop stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset=".35" stop-color="#22d3ee" stop-opacity=".35"/>
+      <stop offset=".65" stop-color="#2cf5a0" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#2cf5a0" stop-opacity=".15"/>
+    </linearGradient>
+    <linearGradient id="aurora-b" x2="1">
+      <stop stop-color="#1fb6e8" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#1fd1d8" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#3cf0b0" stop-opacity=".3"/>
+    </linearGradient>
+    <filter id="aurora-blur" x="-10%" y="-50%" width="120%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <clipPath id="earth-clip"><circle r="22"/></clipPath>
+    <clipPath id="orbit-back"><rect x="-70" y="-40" width="140" height="40"/></clipPath>
+    <clipPath id="orbit-front"><rect x="-70" y="0" width="140" height="40"/></clipPath>
+    <g id="rocket">
+      <path d="M-5 0 L-11 -4 L-11 4 Z" fill="#5eead4">
+        <animate attributeName="opacity" values="1;.4;1" dur=".3s" repeatCount="indefinite"/>
+      </path>
+      <path d="M-3 -2 L-7 -5 L-7 -1 Z M-3 2 L-7 5 L-7 1 Z" fill="#8b5cf6"/>
+      <path d="M-5 -2.2 L2 -2.2 Q7 0 2 2.2 L-5 2.2 Z" fill="#f4f7fb"/>
+      <circle r="1.1" fill="#4aa8ff"/>
+    </g>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      .typed { clip-path: none; }
+      .motion { display: none; }
+    }
+  </style>
+  <rect x=".5" y=".5" width="639" height="252" rx="15"
+        fill="url(#background)" stroke="#3fb8c9"/>
+  <g filter="url(#aurora-blur)">
+    <ellipse cx="500" cy="110" rx="170" ry="90" fill="url(#aurora-violet)">
+      <animate class="motion" attributeName="opacity" values=".8;1;.8" dur="10s" repeatCount="indefinite"/>
+    </ellipse>
+    <g transform="translate(640 0) scale(-1 1)" opacity=".8">
+    <path d="M160 200 C260 150 340 180 430 130 S580 60 640 70 L640 140 C560 150 480 210 380 215 S230 225 160 200 Z"
+          fill="url(#aurora-a)">
+      <animateTransform class="motion" attributeName="transform" type="translate"
+                        values="0 0;0 -8;0 0" dur="9s" repeatCount="indefinite"/>
+    </path>
+    <path d="M260 120 C360 90 460 110 640 40 L640 80 C500 130 400 140 260 150 Z"
+          fill="url(#aurora-b)">
+      <animateTransform class="motion" attributeName="transform" type="translate"
+                        values="0 0;0 10;0 0" dur="11s" repeatCount="indefinite"/>
+    </path>
+    </g>
+  </g>
+  <path d="M1 41H639" stroke="#3fb8c9" opacity=".5"/>
+  <circle cx="23" cy="21" r="4" fill="#ff5f57"/>
+  <circle cx="38" cy="21" r="4" fill="#febc2e"/>
+  <circle cx="53" cy="21" r="4" fill="#28c840"/>
+  <text x="320" y="26" text-anchor="middle" fill="#a8e6dc"
+        font-size="14">dvsr1411 / terminal</text>
+  <circle class="motion" cx="546" cy="154" r="0.9" fill="#ffffff">
+    <animate attributeName="opacity" values=".22;.68;.22" dur="4.90s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="308" cy="92" r="1.2" fill="#ffffff" opacity=".23"/>
+  <circle cx="565" cy="217" r="0.9" fill="#ffffff" opacity=".23"/>
+  <circle cx="124" cy="54" r="0.6" fill="#ffffff" opacity=".23"/>
+  <circle class="motion" cx="405" cy="239" r="0.9" fill="#ffffff">
+    <animate attributeName="opacity" values=".22;.68;.22" dur="3.06s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="525" cy="129" r="1.2" fill="#ffffff" opacity=".23"/>
+  <circle cx="423" cy="83" r="1.2" fill="#ffffff" opacity=".23"/>
+  <circle cx="75" cy="83" r="0.6" fill="#ffffff" opacity=".23"/>
+  <circle class="motion" cx="166" cy="228" r="1.2" fill="#ffffff">
+    <animate attributeName="opacity" values=".22;.68;.22" dur="3.85s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="227" cy="132" r="1.2" fill="#ffffff" opacity=".23"/>
+  <circle cx="138" cy="231" r="1.2" fill="#ffffff" opacity=".23"/>
+  <circle cx="82" cy="127" r="0.9" fill="#ffffff" opacity=".23"/>
+  <circle class="motion" cx="95" cy="177" r="0.9" fill="#ffffff">
+    <animate attributeName="opacity" values=".22;.68;.22" dur="4.06s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="626" cy="84" r="1.2" fill="#ffffff" opacity=".23"/>
+  <circle cx="430" cy="177" r="0.9" fill="#ffffff" opacity=".23"/>
+  <circle cx="30" cy="158" r="0.9" fill="#ffffff" opacity=".23"/>
+  <circle class="motion" cx="597" cy="61" r="1.2" fill="#ffffff">
+    <animate attributeName="opacity" values=".22;.68;.22" dur="3.32s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="500" cy="143" r="1.2" fill="#ffffff" opacity=".23"/>
+  <circle cx="17" cy="151" r="0.6" fill="#ffffff" opacity=".23"/>
+  <circle cx="131" cy="190" r="0.6" fill="#ffffff" opacity=".23"/>
+  <circle class="motion" cx="266" cy="182" r="0.9" fill="#ffffff">
+    <animate attributeName="opacity" values=".22;.68;.22" dur="2.55s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="77" cy="118" r="0.6" fill="#ffffff" opacity=".23"/>
+  <circle cx="580" cy="184" r="1.2" fill="#ffffff" opacity=".23"/>
+  <circle cx="144" cy="112" r="1.2" fill="#ffffff" opacity=".23"/>
+  <circle class="motion" cx="326" cy="137" r="0.9" fill="#ffffff">
+    <animate attributeName="opacity" values=".22;.68;.22" dur="2.84s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="108" cy="195" r="1.2" fill="#ffffff" opacity=".23"/>
+  <circle cx="291" cy="133" r="0.6" fill="#ffffff" opacity=".23"/>
+  <circle cx="63" cy="240" r="0.9" fill="#ffffff" opacity=".23"/>
+  <circle class="motion" cx="31" cy="167" r="1.2" fill="#ffffff">
+    <animate attributeName="opacity" values=".22;.68;.22" dur="3.11s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="67" cy="234" r="0.6" fill="#ffffff" opacity=".23"/>
+  <circle cx="329" cy="114" r="0.6" fill="#ffffff" opacity=".23"/>
+  <circle cx="508" cy="53" r="1.2" fill="#ffffff" opacity=".23"/>
+  <circle class="motion" cx="589" cy="182" r="1.2" fill="#ffffff">
+    <animate attributeName="opacity" values=".22;.68;.22" dur="2.76s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="508" cy="235" r="1.2" fill="#ffffff" opacity=".23"/>
+  <circle cx="412" cy="94" r="0.6" fill="#ffffff" opacity=".23"/>
+  <circle cx="269" cy="86" r="1.2" fill="#ffffff" opacity=".23"/>
+  <circle class="motion" cx="125" cy="102" r="0.6" fill="#ffffff">
+    <animate attributeName="opacity" values=".22;.68;.22" dur="4.59s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="561" cy="126" r="0.9" fill="#ffffff" opacity=".23"/>
+  <circle cx="335" cy="60" r="0.6" fill="#ffffff" opacity=".23"/>
+  <circle cx="441" cy="71" r="1.2" fill="#ffffff" opacity=".23"/>
+  <circle class="motion" cx="331" cy="112" r="1.2" fill="#ffffff">
+    <animate attributeName="opacity" values=".22;.68;.22" dur="4.99s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="503" cy="67" r="1.2" fill="#ffffff" opacity=".23"/>
+  <g transform="translate(565 110) rotate(-22)">
+    <path d="M-48 0 A48 17 0 0 1 48 0" fill="none" stroke="#74e3e7" stroke-width="1.2" opacity=".75"/>
+    <g clip-path="url(#orbit-back)" class="motion">
+      <g><use href="#rocket"/>
+        <animateMotion path="M48 0 A48 17 0 1 1 -48 0 A48 17 0 1 1 48 0"
+                       rotate="auto" dur="7s" repeatCount="indefinite"/>
+      </g>
+    </g>
+    <circle r="22" fill="url(#planet)"/>
+    <g clip-path="url(#earth-clip)" fill="#4caf6a">
+      <path d="M-14 -14 C-8 -19 0 -17 -2 -10 C-4 -5 -10 -4 -12 1 C-16 -2 -20 -8 -14 -14 Z"/>
+      <path d="M4 -4 C10 -8 17 -6 16 0 C15 6 10 8 8 14 C4 10 2 4 4 -4 Z"/>
+      <path d="M-10 8 C-6 6 -2 10 -5 15 C-9 14 -12 11 -10 8 Z"/>
+    </g>
+    <circle r="22" fill="none" stroke="#bfe6ff" opacity=".25"/>
+    <path d="M-48 0 A48 17 0 0 0 48 0" fill="none" stroke="#74e3e7" stroke-width="1.2" opacity=".75"/>
+    <g clip-path="url(#orbit-front)" class="motion">
+      <g><use href="#rocket"/>
+        <animateMotion path="M48 0 A48 17 0 1 1 -48 0 A48 17 0 1 1 48 0"
+                       rotate="auto" dur="7s" repeatCount="indefinite"/>
+      </g>
+    </g>
+  </g>
+  <clipPath id="line-0">
+    <rect x="26" y="57" width="487" height="25">
+      <animate attributeName="width" values="0;0;487"
+               keyTimes="0;0.173853;1" dur="1.438000s" fill="freeze"/>
+    </rect>
+  </clipPath>
+  <text class="typed" clip-path="url(#line-0)" x="26" y="76"
+        font-size="18" textLength="484"
+        lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#74e3e7">dvsr1411@etl:~$ </tspan><tspan fill="#eef6ff">psql -xc &quot;SELECT * FROM me;&quot;</tspan></text>
+  <rect class="motion" x="26" y="61" width="9" height="18" fill="#7dffb3" opacity="0">
+    <set attributeName="opacity" to=".9" begin="0.250000s" dur="1.188000s"/>
+    <animate attributeName="x" from="26" to="510"
+             begin="0.250000s" dur="1.188000s"/>
+  </rect>
+  <clipPath id="line-1">
+    <rect x="26" y="82" width="465" height="25">
+      <animate attributeName="width" values="0;0;465"
+               keyTimes="0;0.578752;1" dur="2.692000s" fill="freeze"/>
+    </rect>
+  </clipPath>
+  <text class="typed" clip-path="url(#line-1)" x="26" y="101"
+        font-size="18" textLength="462"
+        lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#9fb3c8">-[ 1 RECORD ]-----------------------------</tspan></text>
+  <rect class="motion" x="26" y="86" width="9" height="18" fill="#7dffb3" opacity="0">
+    <set attributeName="opacity" to=".9" begin="1.558000s" dur="1.134000s"/>
+    <animate attributeName="x" from="26" to="488"
+             begin="1.558000s" dur="1.134000s"/>
+  </rect>
+  <clipPath id="line-2">
+    <rect x="26" y="107" width="289" height="25">
+      <animate attributeName="width" values="0;0;289"
+               keyTimes="0;0.800228;1" dur="3.514000s" fill="freeze"/>
+    </rect>
+  </clipPath>
+  <text class="typed" clip-path="url(#line-2)" x="26" y="126"
+        font-size="18" textLength="286"
+        lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#7cc4ff">name   </tspan><tspan fill="#9fb3c8">| </tspan><tspan fill="#ffffff" font-weight="bold">D.V.Sathwik Reddy</tspan></text>
+  <rect class="motion" x="26" y="111" width="9" height="18" fill="#7dffb3" opacity="0">
+    <set attributeName="opacity" to=".9" begin="2.812000s" dur="0.702000s"/>
+    <animate attributeName="x" from="26" to="312"
+             begin="2.812000s" dur="0.702000s"/>
+  </rect>
+  <clipPath id="line-3">
+    <rect x="26" y="132" width="366" height="25">
+      <animate attributeName="width" values="0;0;366"
+               keyTimes="0;0.803094;1" dur="4.525000s" fill="freeze"/>
+    </rect>
+  </clipPath>
+  <text class="typed" clip-path="url(#line-3)" x="26" y="151"
+        font-size="18" textLength="363"
+        lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#7cc4ff">role   </tspan><tspan fill="#9fb3c8">| </tspan><tspan fill="#eef6ff">Project Engineer @ C-DAC</tspan></text>
+  <rect class="motion" x="26" y="136" width="9" height="18" fill="#7dffb3" opacity="0">
+    <set attributeName="opacity" to=".9" begin="3.634000s" dur="0.891000s"/>
+    <animate attributeName="x" from="26" to="389"
+             begin="3.634000s" dur="0.891000s"/>
+  </rect>
+  <clipPath id="line-4">
+    <rect x="26" y="157" width="399" height="25">
+      <animate attributeName="width" values="0;0;399"
+               keyTimes="0;0.826954;1" dur="5.617000s" fill="freeze"/>
+    </rect>
+  </clipPath>
+  <text class="typed" clip-path="url(#line-4)" x="26" y="176"
+        font-size="18" textLength="396"
+        lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#7cc4ff">builds </tspan><tspan fill="#9fb3c8">| </tspan><tspan fill="#eef6ff">Data Pipelines on the Cloud</tspan></text>
+  <rect class="motion" x="26" y="161" width="9" height="18" fill="#7dffb3" opacity="0">
+    <set attributeName="opacity" to=".9" begin="4.645000s" dur="0.972000s"/>
+    <animate attributeName="x" from="26" to="422"
+             begin="4.645000s" dur="0.972000s"/>
+  </rect>
+  <clipPath id="line-5">
+    <rect x="26" y="182" width="465" height="25">
+      <animate attributeName="width" values="0;0;465"
+               keyTimes="0;0.834959;1" dur="6.871000s" fill="freeze"/>
+    </rect>
+  </clipPath>
+  <text class="typed" clip-path="url(#line-5)" x="26" y="201"
+        font-size="18" textLength="462"
+        lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#7cc4ff">status </tspan><tspan fill="#9fb3c8">| </tspan><tspan fill="#eef6ff">Always Learning, Always Tinkering</tspan></text>
+  <rect class="motion" x="26" y="186" width="9" height="18" fill="#7dffb3" opacity="0">
+    <set attributeName="opacity" to=".9" begin="5.737000s" dur="1.134000s"/>
+    <animate attributeName="x" from="26" to="488"
+             begin="5.737000s" dur="1.134000s"/>
+  </rect>
+  <rect class="motion" x="26" y="211" width="9" height="18" fill="#7dffb3" opacity="0">
+    <animate attributeName="opacity" values="1;0" calcMode="discrete"
+             begin="6.991000s" dur="1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
