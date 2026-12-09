@@ -58,16 +58,16 @@ I build scalable, data-driven solutions, from raw data to dashboards.
 [<img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" title="AWS Certified Cloud Practitioner" width="100" height="100">](https://www.credly.com/badges/bde41935-66ac-4ae6-91cc-3fc265ec87e5/public_url)
 [<img src="https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="AWS Certified Solutions Architect - Associate" title="AWS Certified Solutions Architect - Associate" width="100" height="100">](https://www.credly.com/badges/32147648-871a-408e-a807-7556d62cdc81/public_url)
 [<img src="https://images.credly.com/images/70eb1e3f-d4de-4377-a062-b20fb29594ea/azure-data-fundamentals-600x600.png" alt="Microsoft Certified: Azure Data Fundamentals" title="Microsoft Certified: Azure Data Fundamentals" width="100" height="100">](https://learn.microsoft.com/api/credentials/share/en-us/dvsr1411/AE941330E9987EC2?sharingId=3DD986B7CD0075F6)
-[<img src="https://www.databricks.com/sites/default/files/2025-10/associate-badge-de.png" alt="Databricks Certified Data Engineer Associate" title="Databricks Certified Data Engineer Associate" width="100" height="100">](https://learn.microsoft.com/api/credentials/share/en-us/dvsr1411/AE941330E9987EC2?sharingId=3DD986B7CD0075F6)
+[<img src="https://www.databricks.com/sites/default/files/2025-10/associate-badge-de.png" alt="Databricks Certified Data Engineer Associate" title="Databricks Certified Data Engineer Associate" height="100">](https://learn.microsoft.com/api/credentials/share/en-us/dvsr1411/AE941330E9987EC2?sharingId=3DD986B7CD0075F6)
 </div>
 
 ## My GitHub Portfolio📈
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=dvsr1411&theme=neon&show_icons=true&hide_border=true&rank_icon=github)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DVSR1411&theme=neon&layout=donut&langs_count=5&hide_border=true)
+![Stats](https://github-stats-extended.vercel.app/api?username=dvsr1411&theme=neon&show_icons=true&hide_border=true&rank_icon=github)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=DVSR1411&theme=neon&layout=donut&hide=javascript&langs_count=5&hide_border=true)
 ![Streak](https://streak-stats.demolab.com/?user=dvsr1411&theme=neon&hide_border=true)
-![Contributions](https://github-readme-activity-graph.vercel.app/graph?username=dvsr1411&bg_color=000000&color=3fc3b2&line=f6499d&point=3fc3b2&area=true&area_color=3fc3b2&hide_border=true)
+![Contributions](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dvsr1411&bg_color=000000&color=3fc3b2&line=f6499d&point=3fc3b2&area=true&area_color=3fc3b2&hide_border=true)
 </div>
 
 ## Let's Connect🤝
