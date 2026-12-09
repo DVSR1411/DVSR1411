@@ -6,11 +6,15 @@ import random
 from html import escape
 from pathlib import Path
 
-WIDTH = 640
+WIDTH = 880
+BASE_WIDTH = 640  # layout the artwork was drawn for
+SHIFT = WIDTH - BASE_WIDTH
+PLANET_NUDGE = -60  # moves only the planet (negative = left)
 LEFT = 26
-FONT_SIZE = 18
-CHAR_WIDTH = 11
-LINE_HEIGHT = 25
+FONT_SIZE = 22
+CHAR_WIDTH = 13
+LINE_HEIGHT = 32
+BASE_HEIGHT = 253  # height the artwork was drawn for
 MAX_COLUMNS = 45
 
 
@@ -46,7 +50,8 @@ def terminal_rows(handle, record):
 
 def render_svg(handle, record, seed):
     rows = terminal_rows(handle, record)
-    height = max(250, 103 + len(rows) * LINE_HEIGHT)
+    height = max(250, 108 + len(rows) * LINE_HEIGHT)
+    vscale = height / BASE_HEIGHT
     rng = random.Random(seed)
     parts = [f'''<svg xmlns="http://www.w3.org/2000/svg"
   width="{WIDTH}" height="{height}" viewBox="0 0 {WIDTH} {height}"
@@ -103,10 +108,10 @@ def render_svg(handle, record, seed):
   <rect x=".5" y=".5" width="{WIDTH - 1}" height="{height - 1}" rx="15"
         fill="url(#background)" stroke="#3fb8c9"/>
   <g filter="url(#aurora-blur)">
-    <ellipse cx="500" cy="110" rx="170" ry="90" fill="url(#aurora-violet)">
+    <ellipse cx="{500 + SHIFT}" cy="{round(110 * vscale)}" rx="170" ry="90" fill="url(#aurora-violet)">
       <animate class="motion" attributeName="opacity" values=".8;1;.8" dur="10s" repeatCount="indefinite"/>
     </ellipse>
-    <g transform="translate(640 0) scale(-1 1)" opacity=".8">
+    <g transform="translate({WIDTH} 0) scale({-WIDTH / BASE_WIDTH:.6f} {vscale:.6f})" opacity=".8">
     <path d="M160 200 C260 150 340 180 430 130 S580 60 640 70 L640 140 C560 150 480 210 380 215 S230 225 160 200 Z"
           fill="url(#aurora-a)">
       <animateTransform class="motion" attributeName="transform" type="translate"
@@ -119,11 +124,11 @@ def render_svg(handle, record, seed):
     </path>
     </g>
   </g>
-  <path d="M1 41H639" stroke="#3fb8c9" opacity=".5"/>
+  <path d="M1 41H{WIDTH - 1}" stroke="#3fb8c9" opacity=".5"/>
   <circle cx="23" cy="21" r="4" fill="#ff5f57"/>
   <circle cx="38" cy="21" r="4" fill="#febc2e"/>
   <circle cx="53" cy="21" r="4" fill="#28c840"/>
-  <text x="320" y="26" text-anchor="middle" fill="#a8e6dc"
+  <text x="{WIDTH // 2}" y="26" text-anchor="middle" fill="#a8e6dc"
         font-size="14">{escape(handle)} / terminal</text>''']
 
     for index in range(42):
@@ -138,7 +143,7 @@ def render_svg(handle, record, seed):
         else:
             parts.append(f'  <circle cx="{x}" cy="{y}" r="{radius}" fill="#ffffff" opacity=".23"/>')
 
-    parts.append('''  <g transform="translate(565 110) rotate(-22)">
+    parts.append(f'''  <g transform="translate({565 + SHIFT + PLANET_NUDGE} {round(110 * vscale)}) rotate(-22)">
     <path d="M-48 0 A48 17 0 0 1 48 0" fill="none" stroke="#74e3e7" stroke-width="1.2" opacity=".75"/>
     <g clip-path="url(#orbit-back)" class="motion">
       <g><use href="#rocket"/>
@@ -164,7 +169,7 @@ def render_svg(handle, record, seed):
 
     start = 0.25
     for index, row in enumerate(rows):
-        y = 76 + index * LINE_HEIGHT
+        y = 82 + index * LINE_HEIGHT
         chars = sum(len(text) for _, text, _ in row)
         length = CHAR_WIDTH * chars
         duration = max(0.22, chars * 0.027)
@@ -175,7 +180,7 @@ def render_svg(handle, record, seed):
         )
         end = start + duration
         parts.append(f'''  <clipPath id="line-{index}">
-    <rect x="{LEFT}" y="{y - 19}" width="{length + 3}" height="{LINE_HEIGHT}">
+    <rect x="{LEFT}" y="{y - 23}" width="{length + 3}" height="{LINE_HEIGHT}">
       <animate attributeName="width" values="0;0;{length + 3}"
                keyTimes="0;{start / end:.6f};1" dur="{end:.6f}s" fill="freeze"/>
     </rect>
@@ -183,15 +188,15 @@ def render_svg(handle, record, seed):
   <text class="typed" clip-path="url(#line-{index})" x="{LEFT}" y="{y}"
         font-size="{FONT_SIZE}" textLength="{length}"
         lengthAdjust="spacingAndGlyphs" xml:space="preserve">{spans}</text>
-  <rect class="motion" x="{LEFT}" y="{y - 15}" width="9" height="18" fill="#7dffb3" opacity="0">
+  <rect class="motion" x="{LEFT}" y="{y - 18}" width="11" height="22" fill="#7dffb3" opacity="0">
     <set attributeName="opacity" to=".9" begin="{start:.6f}s" dur="{duration:.6f}s"/>
     <animate attributeName="x" from="{LEFT}" to="{LEFT + length}"
              begin="{start:.6f}s" dur="{duration:.6f}s"/>
   </rect>''')
         start = end + 0.12
 
-    cursor_y = 76 + len(rows) * LINE_HEIGHT - 15
-    parts.append(f'''  <rect class="motion" x="{LEFT}" y="{cursor_y}" width="9" height="18" fill="#7dffb3" opacity="0">
+    cursor_y = 82 + len(rows) * LINE_HEIGHT - 18
+    parts.append(f'''  <rect class="motion" x="{LEFT}" y="{cursor_y}" width="11" height="22" fill="#7dffb3" opacity="0">
     <animate attributeName="opacity" values="1;0" calcMode="discrete"
              begin="{start:.6f}s" dur="1s" repeatCount="indefinite"/>
   </rect>
